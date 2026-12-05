@@ -6,6 +6,7 @@ sample = generate("chi2", size=1000, df=10, random_state=42)
 
 # 2. Строим график
 plot_pdf_vs_hist(sample, "chi2", df=10)
+plt.savefig("chi2_vs_sample.png", dpi=150, bbox_inches='tight')
 plt.show()
 
 # 3. Тестируем
